@@ -18,15 +18,15 @@ IntentFirst Content Studio adds an **IntentFirst Content Studio** entry to the D
 
 ## Install
 
-The source is installable directly from GitHub's release tarball. There is no build step and the package declares no npm dependencies.
+Install the published package from npm. There is no build step and the package declares no npm dependencies.
 
 ```sh
-dsh plugin --profile web add https://github.com/networktso/dsh-intentfirst-content-studio/archive/refs/heads/main.tar.gz
+dsh plugin --profile web add dsh-intentfirst-content-studio
 ```
 
 Restart DSH if needed, confirm **IntentFirst Content Studio** under Plugins, then open it from the sidebar.
 
-> An npm release is not published yet, so use the GitHub install command above for now.
+Package: [`dsh-intentfirst-content-studio` on npm](https://www.npmjs.com/package/dsh-intentfirst-content-studio).
 
 ## Compatibility
 
@@ -60,7 +60,6 @@ The top-bar pills are readiness indicators: **AI ready · provider / model** rep
 - DSH is in developer preview; changing DSH versions can require plugin updates.
 - AI features depend on a configured model, quota, and connectivity. Generated facts and claims should still be reviewed before publishing.
 - The installed source package is named `dsh-intentfirst-content-studio`. Internal legacy identifiers such as `social-writer` routes and stored keys are retained for data compatibility.
-- npm publishing is pending; GitHub installation is supported now.
 - The plugin is community software and is not affiliated with DeepSeek AI.
 
 ## License
