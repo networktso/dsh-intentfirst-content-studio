@@ -21,9 +21,10 @@ IntentFirst Content Studio adds an **IntentFirst Content Studio** entry to the D
 Install the published package from npm. There is no build step and the package declares no npm dependencies.
 
 ```sh
-dsh plugin --profile web add dsh-intentfirst-content-studio
+dsh plugin --profile web add dsh-intentfirst-content-studio --registry=https://registry.npmjs.org/
 ```
 
+Use the explicit official registry if your npm configuration points to a mirror.
 Restart DSH if needed, confirm **IntentFirst Content Studio** under Plugins, then open it from the sidebar.
 
 Package: [`dsh-intentfirst-content-studio` on npm](https://www.npmjs.com/package/dsh-intentfirst-content-studio).
