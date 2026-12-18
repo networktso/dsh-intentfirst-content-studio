@@ -18,10 +18,10 @@ IntentFirst Content Studio adds an **IntentFirst Content Studio** entry to the D
 
 ## Install
 
-The source is installable directly from GitHub. There is no build step and the package declares no npm dependencies.
+The source is installable directly from GitHub's release tarball. There is no build step and the package declares no npm dependencies.
 
 ```sh
-dsh plugin --profile web add github:networktso/dsh-intentfirst-content-studio
+dsh plugin --profile web add https://github.com/networktso/dsh-intentfirst-content-studio/archive/refs/heads/main.tar.gz
 ```
 
 Restart DSH if needed, confirm **IntentFirst Content Studio** under Plugins, then open it from the sidebar.
